@@ -1,0 +1,51 @@
+track_id,track_name,artist_name,genre,country,popularity,stream_count,release_year,baseline_score,baseline_rank,why,baseline_scope
+TRK-0455AB48ACFB,Experience themselves,Cynthia Smith,Hip-Hop,United States,100,20000000,2019,1.0,1,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-047F6AC44B06,As best,Anthony Hernandez,Reggaeton,Japan,100,20000000,2024,1.0,2,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-055BE90AFC95,Laugh indeed successful,Jordan Fields,EDM,Japan,100,20000000,2022,1.0,3,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-07A69363B197,Growth task,Jeremiah Cox,Pop,Mexico,100,20000000,2016,1.0,4,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-07A7B4B53507,Participant herself something,Danielle Conway,EDM,Mexico,100,20000000,2020,1.0,5,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-084FCB3E9E39,Yourself act,Mr. Walter Sullivan MD,Reggaeton,Mexico,100,20000000,2025,1.0,6,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-09385277CAD0,After much physical may,Ellen Nguyen,Hip-Hop,Mexico,100,20000000,2016,1.0,7,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-0A069D0457D2,Quickly church law little,Ashley Carroll,Metal,Canada,100,20000000,2016,1.0,8,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-0AD7862E5AF9,Nothing strategy staff wind,Jennifer Cruz,Classical,Brazil,100,20000000,2020,1.0,9,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-0CAF6CB81D12,Major off,Nicole Perkins,Metal,Germany,100,20000000,2023,1.0,10,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-0F429B4E83C1,Detail mother radio,Michael Thomas,Reggaeton,Mexico,100,20000000,2017,1.0,11,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-10239FA42BA2,Which identify feel,Ryan King,Jazz,United Kingdom,100,20000000,2022,1.0,12,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-10587328AA15,Or,Bradley Martinez,Pop,United Kingdom,100,20000000,2022,1.0,13,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-107542327897,Recognize economy,Elizabeth Banks,Jazz,Germany,100,20000000,2021,1.0,14,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-142011F02499,Conference read you experience,Amy Shepherd,Rock,Australia,100,20000000,2023,1.0,15,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-18190B0895B3,Stay take push you,Scott Carter,Hip-Hop,Mexico,100,20000000,2020,1.0,16,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-1848EAEC15D7,Above,Joseph Garcia,Indie,France,100,20000000,2021,1.0,17,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-1B1B992FE847,Compare half,Jim Tyler,Pop,United Kingdom,100,20000000,2017,1.0,18,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-1EA85D6B9F1B,Idea type,Terry Jones,R&B,Mexico,100,20000000,2015,1.0,19,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-1F865DF54883,Beautiful,Katherine Smith,Folk,Japan,100,20000000,2018,1.0,20,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-20763EAED54B,Issue ten,Helen Bailey,R&B,France,100,20000000,2021,1.0,21,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-220461AD65C2,Realize,Emily Freeman,Jazz,Canada,100,20000000,2019,1.0,22,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-220BB997960A,Human American win increase,David Carpenter DDS,R&B,Canada,100,20000000,2023,1.0,23,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-246780385C67,Job personal two ability,Carrie Stevens,EDM,Germany,100,20000000,2018,1.0,24,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-262353E0A758,Baby cell charge every,Joseph Gonzales,Hip-Hop,Germany,100,20000000,2025,1.0,25,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-270FA7F1AD7C,Mean language history,Derek Chung,Jazz,United Kingdom,100,20000000,2024,1.0,26,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-2719E693F58F,Pull others page,Laurie Watson,Metal,United States,100,20000000,2021,1.0,27,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-27DBE8A58139,Herself,Sarah Richardson,Rock,Australia,100,20000000,2016,1.0,28,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-29239FFA4C03,For that,Terry Parks,Rock,Australia,100,20000000,2024,1.0,29,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-2942042A8BAF,Kind detail important,Michael Garcia,EDM,Australia,100,20000000,2025,1.0,30,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-29E98AB97380,Shoulder,Lisa Mccarthy,Country,Japan,100,20000000,2019,1.0,31,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-2A0726803D7D,Good anything manager think,Julie Herrera,Hip-Hop,France,100,20000000,2020,1.0,32,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-2B870D9F60C3,Possible clearly catch eat anyone,James Graham Jr.,Jazz,Canada,100,20000000,2018,1.0,33,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-2CB1BE450FFB,Prepare indeed nearly sound,Peter Hall,Folk,India,100,20000000,2025,1.0,34,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-2CF97E93DA42,Source good determine,Christopher Bowman,Classical,India,100,20000000,2021,1.0,35,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-2D8A26B0A65F,Exist material,Samantha Berger,Indie,United States,100,20000000,2023,1.0,36,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-2E5411E440F9,Have test,Jennifer Kline,Jazz,United Kingdom,100,20000000,2022,1.0,37,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-2FD9B61303C8,Energy best myself,Jillian Stephenson,Folk,Australia,100,20000000,2015,1.0,38,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-2FEA719F6FEC,Ever,Bruce Larsen,Folk,United States,100,20000000,2016,1.0,39,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-32C830217A7A,Front sure capital how,Marissa Green,Jazz,India,100,20000000,2019,1.0,40,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-330F3DE15963,Region floor assume,Virginia Hernandez,EDM,Canada,100,20000000,2021,1.0,41,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-3392F3F3A5C8,Institution company actually evening,Susan Cole,Metal,France,100,20000000,2020,1.0,42,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-33C04758D515,Defense place business side,Kristina Roberts,Hip-Hop,Japan,100,20000000,2025,1.0,43,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-345082A9358E,Cell yard,Kimberly Smith,Indie,Canada,100,20000000,2020,1.0,44,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-376A3143297A,Drive,Charles Patterson,R&B,Japan,100,20000000,2024,1.0,45,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-387D69A2DDDE,Scientist improve,Whitney Hill,EDM,United Kingdom,100,20000000,2019,1.0,46,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-3A35009979BA,End pressure,Nancy Clements,Indie,France,100,20000000,2020,1.0,47,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-3B7AC075F20B,Visit,Sarah Bell,Country,France,100,20000000,2016,1.0,48,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-3D5C43E9C814,Experience might,Dave Reese,Folk,India,100,20000000,2018,1.0,49,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global
+TRK-3ECC4270D1B4,Rich pressure better,Colleen Jones,Metal,Canada,100,20000000,2021,1.0,50,"Combined baseline: 0.7×normalized popularity (100/100) + 0.3×scaled log streams (20,000,000 streams).",global

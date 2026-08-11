@@ -1,0 +1,45 @@
+{
+  "question": "Does SpotifyTune reduce popularity bias vs a pure popularity baseline?",
+  "models": {
+    "popularity": {
+      "mean_popularity": 100.0,
+      "pct_high_popularity": 1.0,
+      "mean_novelty": 0.0,
+      "catalog_coverage": 0.00011764705882352942,
+      "artist_diversity": 1.0,
+      "genre_diversity": 0.6000000000000001
+    },
+    "content": {
+      "mean_popularity": 47.563333333333325,
+      "pct_high_popularity": 0.03666666666666667,
+      "mean_novelty": 0.5243666666666668,
+      "catalog_coverage": 0.0035294117647058825,
+      "artist_diversity": 0.98,
+      "genre_diversity": 0.63
+    },
+    "audio": {
+      "mean_popularity": 46.90666666666667,
+      "pct_high_popularity": 0.020000000000000004,
+      "mean_novelty": 0.5309333333333333,
+      "catalog_coverage": 0.0035294117647058825,
+      "artist_diversity": 1.0,
+      "genre_diversity": 0.7066666666666668
+    },
+    "hybrid": {
+      "mean_popularity": 53.61333333333333,
+      "pct_high_popularity": 0.08666666666666667,
+      "mean_novelty": 0.4638666666666665,
+      "catalog_coverage": 0.0035294117647058825,
+      "artist_diversity": 1.0,
+      "genre_diversity": 0.7233333333333334
+    },
+    "discovery": {
+      "mean_popularity": 36.60666666666667,
+      "pct_high_popularity": 0.0,
+      "mean_novelty": 0.6339333333333333,
+      "catalog_coverage": 0.0035294117647058825,
+      "artist_diversity": 1.0,
+      "genre_diversity": 0.7099999999999999
+    }
+  }
+}

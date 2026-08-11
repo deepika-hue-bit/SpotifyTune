@@ -1,0 +1,173 @@
+{
+  "limitation": "No user interaction histories available. Precision@K/Recall@K against true user preference are NOT computed. Metrics below are offline proxies.",
+  "n_seeds": 30,
+  "k": 10,
+  "model_comparison": {
+    "popularity": {
+      "n_evals": 30,
+      "mean_popularity": 100.0,
+      "pct_high_popularity": 1.0,
+      "mean_novelty": 0.0,
+      "artist_diversity": 1.0,
+      "genre_diversity": 0.6000000000000001,
+      "genre_match_rate": 0.05666666666666668,
+      "mean_similarity": null,
+      "catalog_coverage": 0.00011764705882352942,
+      "unique_recommended_tracks": 10
+    },
+    "content": {
+      "n_evals": 30,
+      "mean_popularity": 47.563333333333325,
+      "pct_high_popularity": 0.03666666666666667,
+      "mean_novelty": 0.5243666666666668,
+      "artist_diversity": 0.98,
+      "genre_diversity": 0.63,
+      "genre_match_rate": 0.30666666666666664,
+      "mean_similarity": 0.36333164856608396,
+      "catalog_coverage": 0.0035294117647058825,
+      "unique_recommended_tracks": 300
+    },
+    "audio": {
+      "n_evals": 30,
+      "mean_popularity": 46.90666666666667,
+      "pct_high_popularity": 0.020000000000000004,
+      "mean_novelty": 0.5309333333333333,
+      "artist_diversity": 1.0,
+      "genre_diversity": 0.7066666666666668,
+      "genre_match_rate": 0.1,
+      "mean_similarity": 0.9516167501555122,
+      "catalog_coverage": 0.0035294117647058825,
+      "unique_recommended_tracks": 300
+    },
+    "hybrid": {
+      "n_evals": 30,
+      "mean_popularity": 53.61333333333333,
+      "pct_high_popularity": 0.08666666666666667,
+      "mean_novelty": 0.4638666666666665,
+      "artist_diversity": 1.0,
+      "genre_diversity": 0.7233333333333334,
+      "genre_match_rate": 0.10666666666666667,
+      "mean_similarity": 0.5368075942121165,
+      "catalog_coverage": 0.0035294117647058825,
+      "unique_recommended_tracks": 300
+    },
+    "discovery": {
+      "n_evals": 30,
+      "mean_popularity": 36.60666666666667,
+      "pct_high_popularity": 0.0,
+      "mean_novelty": 0.6339333333333333,
+      "artist_diversity": 1.0,
+      "genre_diversity": 0.7099999999999999,
+      "genre_match_rate": 0.09666666666666669,
+      "mean_similarity": 0.6331757965735794,
+      "catalog_coverage": 0.0035294117647058825,
+      "unique_recommended_tracks": 300
+    },
+    "mood_coldstart": {
+      "n_evals": 6,
+      "mean_popularity": 47.833333333333336,
+      "pct_high_popularity": 0.05000000000000001,
+      "mean_novelty": 0.5216666666666666,
+      "artist_diversity": 1.0,
+      "genre_diversity": 0.6333333333333333,
+      "genre_match_rate": null,
+      "mean_similarity": 0.6576472905458645,
+      "catalog_coverage": 0.0006117647058823529,
+      "unique_recommended_tracks": 52
+    }
+  },
+  "hybrid_weight_experiment": {
+    "balanced": {
+      "n_evals": 15,
+      "mean_popularity": 53.90666666666666,
+      "pct_high_popularity": 0.08666666666666668,
+      "mean_novelty": 0.46093333333333336,
+      "artist_diversity": 1.0,
+      "genre_diversity": 0.7066666666666667,
+      "genre_match_rate": 0.08666666666666667,
+      "mean_similarity": 0.5387478743755806,
+      "catalog_coverage": 0.0017647058823529412,
+      "unique_recommended_tracks": 150,
+      "weights": {
+        "content": 0.35,
+        "audio": 0.35,
+        "popularity": 0.1,
+        "discovery": 0.2
+      }
+    },
+    "audio_heavy": {
+      "n_evals": 15,
+      "mean_popularity": 51.64666666666666,
+      "pct_high_popularity": 0.04,
+      "mean_novelty": 0.4835333333333333,
+      "artist_diversity": 1.0,
+      "genre_diversity": 0.6866666666666668,
+      "genre_match_rate": 0.08000000000000002,
+      "mean_similarity": 0.6809197477345045,
+      "catalog_coverage": 0.0017647058823529412,
+      "unique_recommended_tracks": 150,
+      "weights": {
+        "content": 0.2,
+        "audio": 0.5,
+        "popularity": 0.1,
+        "discovery": 0.2
+      }
+    },
+    "content_heavy": {
+      "n_evals": 15,
+      "mean_popularity": 59.43333333333332,
+      "pct_high_popularity": 0.16666666666666669,
+      "mean_novelty": 0.40566666666666673,
+      "artist_diversity": 1.0,
+      "genre_diversity": 0.7266666666666666,
+      "genre_match_rate": 0.12000000000000004,
+      "mean_similarity": 0.39750112552886885,
+      "catalog_coverage": 0.0017647058823529412,
+      "unique_recommended_tracks": 150,
+      "weights": {
+        "content": 0.5,
+        "audio": 0.2,
+        "popularity": 0.1,
+        "discovery": 0.2
+      }
+    },
+    "discovery_heavy": {
+      "n_evals": 15,
+      "mean_popularity": 38.31333333333334,
+      "pct_high_popularity": 0.0,
+      "mean_novelty": 0.6168666666666668,
+      "artist_diversity": 1.0,
+      "genre_diversity": 0.6799999999999999,
+      "genre_match_rate": 0.11333333333333333,
+      "mean_similarity": 0.6333830914524557,
+      "catalog_coverage": 0.0017647058823529412,
+      "unique_recommended_tracks": 150,
+      "weights": {
+        "content": 0.25,
+        "audio": 0.25,
+        "popularity": 0.05,
+        "discovery": 0.45
+      }
+    },
+    "popularity_tilt": {
+      "n_evals": 15,
+      "mean_popularity": 79.67333333333333,
+      "pct_high_popularity": 0.48666666666666664,
+      "mean_novelty": 0.20326666666666665,
+      "artist_diversity": 0.9933333333333334,
+      "genre_diversity": 0.7133333333333333,
+      "genre_match_rate": 0.11333333333333336,
+      "mean_similarity": 0.5840090722502435,
+      "catalog_coverage": 0.0017411764705882354,
+      "unique_recommended_tracks": 148,
+      "weights": {
+        "content": 0.25,
+        "audio": 0.25,
+        "popularity": 0.35,
+        "discovery": 0.15
+      }
+    }
+  },
+  "selected_hybrid_weights_preset": "discovery_heavy",
+  "selection_rule": "Maximize 0.4*novelty + 0.3*artist_diversity + 0.3*genre_match_rate on a held-in seed sample (proxy objective for discovery-oriented hybrid)."
+}

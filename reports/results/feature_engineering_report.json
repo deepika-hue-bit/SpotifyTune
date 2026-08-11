@@ -1,0 +1,134 @@
+{
+  "decisions": [
+    {
+      "feature": "content_text",
+      "reason": "Primary metadata document for later TF-IDF/content similarity. Fields: ['genre', 'artist_name', 'album_name', 'label', 'country']. Excludes track_id and popularity/streams."
+    },
+    {
+      "feature": "content_text_with_title",
+      "reason": "Secondary text blob including track_name for optional search/display. Not the default content-similarity input because titles are weak semantics."
+    },
+    {
+      "feature": "release_year/month/decade",
+      "reason": "Already present from preprocessing; reused without recomputation side effects."
+    },
+    {
+      "feature": "music_profile_summary",
+      "reason": "Human-readable one-line profile for inspection and future explanations. Not fed into similarity matrices."
+    },
+    {
+      "feature": "explicit_flag",
+      "reason": "Integer 0/1 flag for context filtering; not an audio similarity feature."
+    }
+  ],
+  "n_rows": 85000,
+  "n_cols": 30,
+  "new_columns": [
+    "content_text",
+    "content_text_with_title",
+    "music_profile_summary",
+    "explicit_flag"
+  ],
+  "audio_matrix_shape": [
+    85000,
+    20
+  ],
+  "audio_feature_names": [
+    "danceability",
+    "energy",
+    "loudness",
+    "instrumentalness",
+    "tempo",
+    "duration_minutes",
+    "key_0.0",
+    "key_1.0",
+    "key_2.0",
+    "key_3.0",
+    "key_4.0",
+    "key_5.0",
+    "key_6.0",
+    "key_7.0",
+    "key_8.0",
+    "key_9.0",
+    "key_10.0",
+    "key_11.0",
+    "mode_0.0",
+    "mode_1.0"
+  ],
+  "audio_scale_features": [
+    "danceability",
+    "energy",
+    "loudness",
+    "instrumentalness",
+    "tempo",
+    "duration_minutes"
+  ],
+  "audio_categorical_one_hot": [
+    "key",
+    "mode"
+  ],
+  "excluded_from_audio_matrix": [
+    "track_id",
+    "track_name",
+    "artist_name",
+    "album_name",
+    "genre",
+    "country",
+    "label",
+    "popularity",
+    "normalized_popularity",
+    "stream_count",
+    "log_stream_count"
+  ],
+  "exclusion_reason": "Identifiers and metadata belong in content/text channels. Popularity/streams measure fame, not timbre \u2014 including them in the audio matrix would confound acoustic similarity with popularity bias.",
+  "content_text_fields": [
+    "genre",
+    "artist_name",
+    "album_name",
+    "label",
+    "country"
+  ],
+  "scaler_mean": [
+    0.5207101176470589,
+    0.505412,
+    -27.9993,
+    0.3997807882352941,
+    129.9483514117647,
+    4.248563738235294
+  ],
+  "scaler_scale": [
+    0.27079749623698784,
+    0.2797726634200998,
+    15.598273458208727,
+    0.23146837208485738,
+    40.44408291044393,
+    1.5883278769218425
+  ],
+  "one_hot_categories": {
+    "key": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0
+    ],
+    "mode": [
+      0.0,
+      1.0
+    ]
+  },
+  "music_profiles_sample_n": 25,
+  "notes": [
+    "No recommenders trained in this step.",
+    "Original raw CSV is not modified.",
+    "Mood labels are not present; profiles support later inferred mood matching only."
+  ],
+  "encoder_path_hint": "C:\\Users\\Deepika\\hello\\SpotifyTune\\models\\audio_onehot_encoder.joblib"
+}

@@ -1,0 +1,1365 @@
+{
+  "model": "popularity_baseline",
+  "rank_by": "combined",
+  "n_tracks": 85000,
+  "description": "Non-personalized chart baseline. Recommendations are the highest scoring tracks globally or within an optional genre/country slice.",
+  "limitations": [
+    "No personalization \u2014 ignores seed tracks and musical similarity.",
+    "Strong popularity bias \u2014 repeatedly surfaces already-famous tracks.",
+    "No user interaction histories used or claimed.",
+    "Combined weights (0.7 popularity / 0.3 log-streams) are a documented starting baseline, not an optimized hyperparameter fit."
+  ],
+  "n_genres": 12,
+  "n_countries": 10,
+  "top10_mean_popularity": 100.0,
+  "top10_mean_stream_count": 20000000.0,
+  "catalog_mean_popularity": 48.162894117647056,
+  "catalog_median_popularity": 47.0,
+  "genres": [
+    "Classical",
+    "Country",
+    "EDM",
+    "Folk",
+    "Hip-Hop",
+    "Indie",
+    "Jazz",
+    "Metal",
+    "Pop",
+    "R&B",
+    "Reggaeton",
+    "Rock"
+  ],
+  "countries": [
+    "Australia",
+    "Brazil",
+    "Canada",
+    "France",
+    "Germany",
+    "India",
+    "Japan",
+    "Mexico",
+    "United Kingdom",
+    "United States"
+  ],
+  "top_global_k": 50,
+  "top_global": [
+    {
+      "track_id": "TRK-0455AB48ACFB",
+      "track_name": "Experience themselves",
+      "artist_name": "Cynthia Smith",
+      "genre": "Hip-Hop",
+      "country": "United States",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-047F6AC44B06",
+      "track_name": "As best",
+      "artist_name": "Anthony Hernandez",
+      "genre": "Reggaeton",
+      "country": "Japan",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-055BE90AFC95",
+      "track_name": "Laugh indeed successful",
+      "artist_name": "Jordan Fields",
+      "genre": "EDM",
+      "country": "Japan",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-07A69363B197",
+      "track_name": "Growth task",
+      "artist_name": "Jeremiah Cox",
+      "genre": "Pop",
+      "country": "Mexico",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-07A7B4B53507",
+      "track_name": "Participant herself something",
+      "artist_name": "Danielle Conway",
+      "genre": "EDM",
+      "country": "Mexico",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-084FCB3E9E39",
+      "track_name": "Yourself act",
+      "artist_name": "Mr. Walter Sullivan MD",
+      "genre": "Reggaeton",
+      "country": "Mexico",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-09385277CAD0",
+      "track_name": "After much physical may",
+      "artist_name": "Ellen Nguyen",
+      "genre": "Hip-Hop",
+      "country": "Mexico",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-0A069D0457D2",
+      "track_name": "Quickly church law little",
+      "artist_name": "Ashley Carroll",
+      "genre": "Metal",
+      "country": "Canada",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-0AD7862E5AF9",
+      "track_name": "Nothing strategy staff wind",
+      "artist_name": "Jennifer Cruz",
+      "genre": "Classical",
+      "country": "Brazil",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-0CAF6CB81D12",
+      "track_name": "Major off",
+      "artist_name": "Nicole Perkins",
+      "genre": "Metal",
+      "country": "Germany",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-0F429B4E83C1",
+      "track_name": "Detail mother radio",
+      "artist_name": "Michael Thomas",
+      "genre": "Reggaeton",
+      "country": "Mexico",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-10239FA42BA2",
+      "track_name": "Which identify feel",
+      "artist_name": "Ryan King",
+      "genre": "Jazz",
+      "country": "United Kingdom",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-10587328AA15",
+      "track_name": "Or",
+      "artist_name": "Bradley Martinez",
+      "genre": "Pop",
+      "country": "United Kingdom",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-107542327897",
+      "track_name": "Recognize economy",
+      "artist_name": "Elizabeth Banks",
+      "genre": "Jazz",
+      "country": "Germany",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-142011F02499",
+      "track_name": "Conference read you experience",
+      "artist_name": "Amy Shepherd",
+      "genre": "Rock",
+      "country": "Australia",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-18190B0895B3",
+      "track_name": "Stay take push you",
+      "artist_name": "Scott Carter",
+      "genre": "Hip-Hop",
+      "country": "Mexico",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-1848EAEC15D7",
+      "track_name": "Above",
+      "artist_name": "Joseph Garcia",
+      "genre": "Indie",
+      "country": "France",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-1B1B992FE847",
+      "track_name": "Compare half",
+      "artist_name": "Jim Tyler",
+      "genre": "Pop",
+      "country": "United Kingdom",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-1EA85D6B9F1B",
+      "track_name": "Idea type",
+      "artist_name": "Terry Jones",
+      "genre": "R&B",
+      "country": "Mexico",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-1F865DF54883",
+      "track_name": "Beautiful",
+      "artist_name": "Katherine Smith",
+      "genre": "Folk",
+      "country": "Japan",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-20763EAED54B",
+      "track_name": "Issue ten",
+      "artist_name": "Helen Bailey",
+      "genre": "R&B",
+      "country": "France",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-220461AD65C2",
+      "track_name": "Realize",
+      "artist_name": "Emily Freeman",
+      "genre": "Jazz",
+      "country": "Canada",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-220BB997960A",
+      "track_name": "Human American win increase",
+      "artist_name": "David Carpenter DDS",
+      "genre": "R&B",
+      "country": "Canada",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-246780385C67",
+      "track_name": "Job personal two ability",
+      "artist_name": "Carrie Stevens",
+      "genre": "EDM",
+      "country": "Germany",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-262353E0A758",
+      "track_name": "Baby cell charge every",
+      "artist_name": "Joseph Gonzales",
+      "genre": "Hip-Hop",
+      "country": "Germany",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-270FA7F1AD7C",
+      "track_name": "Mean language history",
+      "artist_name": "Derek Chung",
+      "genre": "Jazz",
+      "country": "United Kingdom",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-2719E693F58F",
+      "track_name": "Pull others page",
+      "artist_name": "Laurie Watson",
+      "genre": "Metal",
+      "country": "United States",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-27DBE8A58139",
+      "track_name": "Herself",
+      "artist_name": "Sarah Richardson",
+      "genre": "Rock",
+      "country": "Australia",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-29239FFA4C03",
+      "track_name": "For that",
+      "artist_name": "Terry Parks",
+      "genre": "Rock",
+      "country": "Australia",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-2942042A8BAF",
+      "track_name": "Kind detail important",
+      "artist_name": "Michael Garcia",
+      "genre": "EDM",
+      "country": "Australia",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-29E98AB97380",
+      "track_name": "Shoulder",
+      "artist_name": "Lisa Mccarthy",
+      "genre": "Country",
+      "country": "Japan",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-2A0726803D7D",
+      "track_name": "Good anything manager think",
+      "artist_name": "Julie Herrera",
+      "genre": "Hip-Hop",
+      "country": "France",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-2B870D9F60C3",
+      "track_name": "Possible clearly catch eat anyone",
+      "artist_name": "James Graham Jr.",
+      "genre": "Jazz",
+      "country": "Canada",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-2CB1BE450FFB",
+      "track_name": "Prepare indeed nearly sound",
+      "artist_name": "Peter Hall",
+      "genre": "Folk",
+      "country": "India",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-2CF97E93DA42",
+      "track_name": "Source good determine",
+      "artist_name": "Christopher Bowman",
+      "genre": "Classical",
+      "country": "India",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-2D8A26B0A65F",
+      "track_name": "Exist material",
+      "artist_name": "Samantha Berger",
+      "genre": "Indie",
+      "country": "United States",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-2E5411E440F9",
+      "track_name": "Have test",
+      "artist_name": "Jennifer Kline",
+      "genre": "Jazz",
+      "country": "United Kingdom",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-2FD9B61303C8",
+      "track_name": "Energy best myself",
+      "artist_name": "Jillian Stephenson",
+      "genre": "Folk",
+      "country": "Australia",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-2FEA719F6FEC",
+      "track_name": "Ever",
+      "artist_name": "Bruce Larsen",
+      "genre": "Folk",
+      "country": "United States",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-32C830217A7A",
+      "track_name": "Front sure capital how",
+      "artist_name": "Marissa Green",
+      "genre": "Jazz",
+      "country": "India",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-330F3DE15963",
+      "track_name": "Region floor assume",
+      "artist_name": "Virginia Hernandez",
+      "genre": "EDM",
+      "country": "Canada",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-3392F3F3A5C8",
+      "track_name": "Institution company actually evening",
+      "artist_name": "Susan Cole",
+      "genre": "Metal",
+      "country": "France",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-33C04758D515",
+      "track_name": "Defense place business side",
+      "artist_name": "Kristina Roberts",
+      "genre": "Hip-Hop",
+      "country": "Japan",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-345082A9358E",
+      "track_name": "Cell yard",
+      "artist_name": "Kimberly Smith",
+      "genre": "Indie",
+      "country": "Canada",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-376A3143297A",
+      "track_name": "Drive",
+      "artist_name": "Charles Patterson",
+      "genre": "R&B",
+      "country": "Japan",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-387D69A2DDDE",
+      "track_name": "Scientist improve",
+      "artist_name": "Whitney Hill",
+      "genre": "EDM",
+      "country": "United Kingdom",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-3A35009979BA",
+      "track_name": "End pressure",
+      "artist_name": "Nancy Clements",
+      "genre": "Indie",
+      "country": "France",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-3B7AC075F20B",
+      "track_name": "Visit",
+      "artist_name": "Sarah Bell",
+      "genre": "Country",
+      "country": "France",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-3D5C43E9C814",
+      "track_name": "Experience might",
+      "artist_name": "Dave Reese",
+      "genre": "Folk",
+      "country": "India",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    },
+    {
+      "track_id": "TRK-3ECC4270D1B4",
+      "track_name": "Rich pressure better",
+      "artist_name": "Colleen Jones",
+      "genre": "Metal",
+      "country": "Canada",
+      "popularity": 100,
+      "stream_count": 20000000,
+      "baseline_score": 1.0
+    }
+  ],
+  "top5_by_genre": {
+    "Classical": [
+      {
+        "track_id": "TRK-0AD7862E5AF9",
+        "track_name": "Nothing strategy staff wind",
+        "artist_name": "Jennifer Cruz",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2CF97E93DA42",
+        "track_name": "Source good determine",
+        "artist_name": "Christopher Bowman",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-4B79A30E47B8",
+        "track_name": "Though maintain",
+        "artist_name": "Veronica Sellers",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-65934C17BA83",
+        "track_name": "Term such education",
+        "artist_name": "Tamara Coleman",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-69B4E50F3CD2",
+        "track_name": "Summer such PM",
+        "artist_name": "Brenda Wilson",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "Country": [
+      {
+        "track_id": "TRK-29E98AB97380",
+        "track_name": "Shoulder",
+        "artist_name": "Lisa Mccarthy",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-3B7AC075F20B",
+        "track_name": "Visit",
+        "artist_name": "Sarah Bell",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-42268EDF9856",
+        "track_name": "Owner enter rate assume born",
+        "artist_name": "Kenneth Powell",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-4504539B8477",
+        "track_name": "Because world",
+        "artist_name": "Christina Wilson",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-4B91A74B617D",
+        "track_name": "Until government",
+        "artist_name": "Joshua Miles",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "EDM": [
+      {
+        "track_id": "TRK-055BE90AFC95",
+        "track_name": "Laugh indeed successful",
+        "artist_name": "Jordan Fields",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-07A7B4B53507",
+        "track_name": "Participant herself something",
+        "artist_name": "Danielle Conway",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-246780385C67",
+        "track_name": "Job personal two ability",
+        "artist_name": "Carrie Stevens",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2942042A8BAF",
+        "track_name": "Kind detail important",
+        "artist_name": "Michael Garcia",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-330F3DE15963",
+        "track_name": "Region floor assume",
+        "artist_name": "Virginia Hernandez",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "Folk": [
+      {
+        "track_id": "TRK-1F865DF54883",
+        "track_name": "Beautiful",
+        "artist_name": "Katherine Smith",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2CB1BE450FFB",
+        "track_name": "Prepare indeed nearly sound",
+        "artist_name": "Peter Hall",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2FD9B61303C8",
+        "track_name": "Energy best myself",
+        "artist_name": "Jillian Stephenson",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2FEA719F6FEC",
+        "track_name": "Ever",
+        "artist_name": "Bruce Larsen",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-3D5C43E9C814",
+        "track_name": "Experience might",
+        "artist_name": "Dave Reese",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "Hip-Hop": [
+      {
+        "track_id": "TRK-0455AB48ACFB",
+        "track_name": "Experience themselves",
+        "artist_name": "Cynthia Smith",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-09385277CAD0",
+        "track_name": "After much physical may",
+        "artist_name": "Ellen Nguyen",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-18190B0895B3",
+        "track_name": "Stay take push you",
+        "artist_name": "Scott Carter",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-262353E0A758",
+        "track_name": "Baby cell charge every",
+        "artist_name": "Joseph Gonzales",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2A0726803D7D",
+        "track_name": "Good anything manager think",
+        "artist_name": "Julie Herrera",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "Indie": [
+      {
+        "track_id": "TRK-1848EAEC15D7",
+        "track_name": "Above",
+        "artist_name": "Joseph Garcia",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2D8A26B0A65F",
+        "track_name": "Exist material",
+        "artist_name": "Samantha Berger",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-345082A9358E",
+        "track_name": "Cell yard",
+        "artist_name": "Kimberly Smith",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-3A35009979BA",
+        "track_name": "End pressure",
+        "artist_name": "Nancy Clements",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-776FF2252C0F",
+        "track_name": "Still heavy part wall",
+        "artist_name": "Michael Cummings",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "Jazz": [
+      {
+        "track_id": "TRK-10239FA42BA2",
+        "track_name": "Which identify feel",
+        "artist_name": "Ryan King",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-107542327897",
+        "track_name": "Recognize economy",
+        "artist_name": "Elizabeth Banks",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-220461AD65C2",
+        "track_name": "Realize",
+        "artist_name": "Emily Freeman",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-270FA7F1AD7C",
+        "track_name": "Mean language history",
+        "artist_name": "Derek Chung",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2B870D9F60C3",
+        "track_name": "Possible clearly catch eat anyone",
+        "artist_name": "James Graham Jr.",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "Metal": [
+      {
+        "track_id": "TRK-0A069D0457D2",
+        "track_name": "Quickly church law little",
+        "artist_name": "Ashley Carroll",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-0CAF6CB81D12",
+        "track_name": "Major off",
+        "artist_name": "Nicole Perkins",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2719E693F58F",
+        "track_name": "Pull others page",
+        "artist_name": "Laurie Watson",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-3392F3F3A5C8",
+        "track_name": "Institution company actually evening",
+        "artist_name": "Susan Cole",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-3ECC4270D1B4",
+        "track_name": "Rich pressure better",
+        "artist_name": "Colleen Jones",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "Pop": [
+      {
+        "track_id": "TRK-07A69363B197",
+        "track_name": "Growth task",
+        "artist_name": "Jeremiah Cox",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-10587328AA15",
+        "track_name": "Or",
+        "artist_name": "Bradley Martinez",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-1B1B992FE847",
+        "track_name": "Compare half",
+        "artist_name": "Jim Tyler",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-408181715A70",
+        "track_name": "Senior actually yes popular actually",
+        "artist_name": "Wendy Bell",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-445515CE900D",
+        "track_name": "Best mother fund",
+        "artist_name": "James Olson",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "R&B": [
+      {
+        "track_id": "TRK-1EA85D6B9F1B",
+        "track_name": "Idea type",
+        "artist_name": "Terry Jones",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-20763EAED54B",
+        "track_name": "Issue ten",
+        "artist_name": "Helen Bailey",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-220BB997960A",
+        "track_name": "Human American win increase",
+        "artist_name": "David Carpenter DDS",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-376A3143297A",
+        "track_name": "Drive",
+        "artist_name": "Charles Patterson",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-413ACBA61B65",
+        "track_name": "Under let back piece account",
+        "artist_name": "Jerome Shaw",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "Reggaeton": [
+      {
+        "track_id": "TRK-047F6AC44B06",
+        "track_name": "As best",
+        "artist_name": "Anthony Hernandez",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-084FCB3E9E39",
+        "track_name": "Yourself act",
+        "artist_name": "Mr. Walter Sullivan MD",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-0F429B4E83C1",
+        "track_name": "Detail mother radio",
+        "artist_name": "Michael Thomas",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-4EF1C262055D",
+        "track_name": "Person arm sign",
+        "artist_name": "Robert Pearson",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-821031FC49DB",
+        "track_name": "Ground",
+        "artist_name": "Dean Russell",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "Rock": [
+      {
+        "track_id": "TRK-142011F02499",
+        "track_name": "Conference read you experience",
+        "artist_name": "Amy Shepherd",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-27DBE8A58139",
+        "track_name": "Herself",
+        "artist_name": "Sarah Richardson",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-29239FFA4C03",
+        "track_name": "For that",
+        "artist_name": "Terry Parks",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-4A1C522E0B6C",
+        "track_name": "You fall decision",
+        "artist_name": "Timothy Jones",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-4D16B95CDE5B",
+        "track_name": "Of",
+        "artist_name": "David Rivas",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ]
+  },
+  "top5_by_country": {
+    "Australia": [
+      {
+        "track_id": "TRK-142011F02499",
+        "track_name": "Conference read you experience",
+        "artist_name": "Amy Shepherd",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-27DBE8A58139",
+        "track_name": "Herself",
+        "artist_name": "Sarah Richardson",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-29239FFA4C03",
+        "track_name": "For that",
+        "artist_name": "Terry Parks",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2942042A8BAF",
+        "track_name": "Kind detail important",
+        "artist_name": "Michael Garcia",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2FD9B61303C8",
+        "track_name": "Energy best myself",
+        "artist_name": "Jillian Stephenson",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "Brazil": [
+      {
+        "track_id": "TRK-0AD7862E5AF9",
+        "track_name": "Nothing strategy staff wind",
+        "artist_name": "Jennifer Cruz",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-4B79A30E47B8",
+        "track_name": "Though maintain",
+        "artist_name": "Veronica Sellers",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-5F3C3194F45F",
+        "track_name": "Seek",
+        "artist_name": "Sean Shelton",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-63F94C3B23B5",
+        "track_name": "During direction",
+        "artist_name": "Alexis Williams",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-69BC500A0237",
+        "track_name": "Upon",
+        "artist_name": "Monica Kim",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "Canada": [
+      {
+        "track_id": "TRK-0A069D0457D2",
+        "track_name": "Quickly church law little",
+        "artist_name": "Ashley Carroll",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-220461AD65C2",
+        "track_name": "Realize",
+        "artist_name": "Emily Freeman",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-220BB997960A",
+        "track_name": "Human American win increase",
+        "artist_name": "David Carpenter DDS",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2B870D9F60C3",
+        "track_name": "Possible clearly catch eat anyone",
+        "artist_name": "James Graham Jr.",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-330F3DE15963",
+        "track_name": "Region floor assume",
+        "artist_name": "Virginia Hernandez",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "France": [
+      {
+        "track_id": "TRK-1848EAEC15D7",
+        "track_name": "Above",
+        "artist_name": "Joseph Garcia",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-20763EAED54B",
+        "track_name": "Issue ten",
+        "artist_name": "Helen Bailey",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2A0726803D7D",
+        "track_name": "Good anything manager think",
+        "artist_name": "Julie Herrera",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-3392F3F3A5C8",
+        "track_name": "Institution company actually evening",
+        "artist_name": "Susan Cole",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-3A35009979BA",
+        "track_name": "End pressure",
+        "artist_name": "Nancy Clements",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "Germany": [
+      {
+        "track_id": "TRK-0CAF6CB81D12",
+        "track_name": "Major off",
+        "artist_name": "Nicole Perkins",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-107542327897",
+        "track_name": "Recognize economy",
+        "artist_name": "Elizabeth Banks",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-246780385C67",
+        "track_name": "Job personal two ability",
+        "artist_name": "Carrie Stevens",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-262353E0A758",
+        "track_name": "Baby cell charge every",
+        "artist_name": "Joseph Gonzales",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-677F0FC0D24B",
+        "track_name": "Dinner",
+        "artist_name": "Jesse Parker",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "India": [
+      {
+        "track_id": "TRK-2CB1BE450FFB",
+        "track_name": "Prepare indeed nearly sound",
+        "artist_name": "Peter Hall",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2CF97E93DA42",
+        "track_name": "Source good determine",
+        "artist_name": "Christopher Bowman",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-32C830217A7A",
+        "track_name": "Front sure capital how",
+        "artist_name": "Marissa Green",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-3D5C43E9C814",
+        "track_name": "Experience might",
+        "artist_name": "Dave Reese",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-44E7B512F131",
+        "track_name": "Late soon",
+        "artist_name": "Thomas Sutton",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "Japan": [
+      {
+        "track_id": "TRK-047F6AC44B06",
+        "track_name": "As best",
+        "artist_name": "Anthony Hernandez",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-055BE90AFC95",
+        "track_name": "Laugh indeed successful",
+        "artist_name": "Jordan Fields",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-1F865DF54883",
+        "track_name": "Beautiful",
+        "artist_name": "Katherine Smith",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-29E98AB97380",
+        "track_name": "Shoulder",
+        "artist_name": "Lisa Mccarthy",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-33C04758D515",
+        "track_name": "Defense place business side",
+        "artist_name": "Kristina Roberts",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "Mexico": [
+      {
+        "track_id": "TRK-07A69363B197",
+        "track_name": "Growth task",
+        "artist_name": "Jeremiah Cox",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-07A7B4B53507",
+        "track_name": "Participant herself something",
+        "artist_name": "Danielle Conway",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-084FCB3E9E39",
+        "track_name": "Yourself act",
+        "artist_name": "Mr. Walter Sullivan MD",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-09385277CAD0",
+        "track_name": "After much physical may",
+        "artist_name": "Ellen Nguyen",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-0F429B4E83C1",
+        "track_name": "Detail mother radio",
+        "artist_name": "Michael Thomas",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "United Kingdom": [
+      {
+        "track_id": "TRK-10239FA42BA2",
+        "track_name": "Which identify feel",
+        "artist_name": "Ryan King",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-10587328AA15",
+        "track_name": "Or",
+        "artist_name": "Bradley Martinez",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-1B1B992FE847",
+        "track_name": "Compare half",
+        "artist_name": "Jim Tyler",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-270FA7F1AD7C",
+        "track_name": "Mean language history",
+        "artist_name": "Derek Chung",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2E5411E440F9",
+        "track_name": "Have test",
+        "artist_name": "Jennifer Kline",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ],
+    "United States": [
+      {
+        "track_id": "TRK-0455AB48ACFB",
+        "track_name": "Experience themselves",
+        "artist_name": "Cynthia Smith",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2719E693F58F",
+        "track_name": "Pull others page",
+        "artist_name": "Laurie Watson",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2D8A26B0A65F",
+        "track_name": "Exist material",
+        "artist_name": "Samantha Berger",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-2FEA719F6FEC",
+        "track_name": "Ever",
+        "artist_name": "Bruce Larsen",
+        "popularity": 100,
+        "stream_count": 20000000
+      },
+      {
+        "track_id": "TRK-413ACBA61B65",
+        "track_name": "Under let back piece account",
+        "artist_name": "Jerome Shaw",
+        "popularity": 100,
+        "stream_count": 20000000
+      }
+    ]
+  }
+}

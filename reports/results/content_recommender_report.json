@@ -1,0 +1,11 @@
+{
+  "model": "content_tfidf_nn",
+  "n_tracks": 85000,
+  "n_features": 38898,
+  "text_field": "content_text",
+  "metric": "cosine",
+  "notes": [
+    "Uses metadata TF-IDF; primary fields exclude track_name.",
+    "No user interaction data."
+  ]
+}

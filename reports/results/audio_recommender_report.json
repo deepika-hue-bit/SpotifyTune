@@ -1,0 +1,14 @@
+{
+  "model": "audio_nn",
+  "n_tracks": 85000,
+  "matrix_shape": [
+    85000,
+    20
+  ],
+  "metric": "cosine",
+  "excludes": [
+    "popularity",
+    "stream_count",
+    "track_id"
+  ]
+}

@@ -1,0 +1,727 @@
+[
+  {
+    "track_id": "TRK-252D704367E5",
+    "track_name": "Score",
+    "artist_name": "Isaac Mcfarland",
+    "genre": "Indie",
+    "country": "Canada",
+    "audio": {
+      "danceability": 0.37,
+      "energy": 0.19,
+      "loudness": -12.52,
+      "instrumentalness": 0.185,
+      "tempo": 105.28,
+      "duration_minutes": 6.196133333333333,
+      "key": 0,
+      "mode": 0
+    },
+    "context": {
+      "release_year": 2018,
+      "release_decade": 2010,
+      "explicit": 1,
+      "label": "Island Records"
+    },
+    "popularity": {
+      "popularity": 41,
+      "normalized_popularity": 0.41,
+      "stream_count": 1000,
+      "log_stream_count": 6.90875477931522
+    }
+  },
+  {
+    "track_id": "TRK-5CF7AAC249A3",
+    "track_name": "Total",
+    "artist_name": "Michael Johnson",
+    "genre": "R&B",
+    "country": "Brazil",
+    "audio": {
+      "danceability": 0.78,
+      "energy": 0.81,
+      "loudness": -42.13,
+      "instrumentalness": 0.201,
+      "tempo": 78.52,
+      "duration_minutes": 1.6355333333333333,
+      "key": 8,
+      "mode": 1
+    },
+    "context": {
+      "release_year": 2017,
+      "release_decade": 2010,
+      "explicit": 0,
+      "label": "EMI"
+    },
+    "popularity": {
+      "popularity": 54,
+      "normalized_popularity": 0.54,
+      "stream_count": 1000,
+      "log_stream_count": 6.90875477931522
+    }
+  },
+  {
+    "track_id": "TRK-B7F5967543AB",
+    "track_name": "Would policy",
+    "artist_name": "Jack Smith",
+    "genre": "Rock",
+    "country": "United Kingdom",
+    "audio": {
+      "danceability": 0.19,
+      "energy": 0.84,
+      "loudness": -27.74,
+      "instrumentalness": 0.343,
+      "tempo": 87.9,
+      "duration_minutes": 3.67965,
+      "key": 0,
+      "mode": 1
+    },
+    "context": {
+      "release_year": 2016,
+      "release_decade": 2010,
+      "explicit": 0,
+      "label": "Universal Music"
+    },
+    "popularity": {
+      "popularity": 60,
+      "normalized_popularity": 0.6,
+      "stream_count": 37000,
+      "log_stream_count": 10.518700218288165
+    }
+  },
+  {
+    "track_id": "TRK-8D4D29E0D363",
+    "track_name": "Scene break generation",
+    "artist_name": "Anthony Medina",
+    "genre": "Pop",
+    "country": "United States",
+    "audio": {
+      "danceability": 0.68,
+      "energy": 0.95,
+      "loudness": -49.59,
+      "instrumentalness": 0.44,
+      "tempo": 118.04,
+      "duration_minutes": 6.365466666666666,
+      "key": 5,
+      "mode": 0
+    },
+    "context": {
+      "release_year": 2015,
+      "release_decade": 2010,
+      "explicit": 0,
+      "label": "Universal Music"
+    },
+    "popularity": {
+      "popularity": 29,
+      "normalized_popularity": 0.29,
+      "stream_count": 1000,
+      "log_stream_count": 6.90875477931522
+    }
+  },
+  {
+    "track_id": "TRK-5D45B4E063F0",
+    "track_name": "Gas this",
+    "artist_name": "Joshua Kennedy",
+    "genre": "Country",
+    "country": "Germany",
+    "audio": {
+      "danceability": 0.23,
+      "energy": 0.62,
+      "loudness": -10.13,
+      "instrumentalness": 0.087,
+      "tempo": 99.55,
+      "duration_minutes": 4.5648,
+      "key": 6,
+      "mode": 1
+    },
+    "context": {
+      "release_year": 2023,
+      "release_decade": 2020,
+      "explicit": 1,
+      "label": "XL Recordings"
+    },
+    "popularity": {
+      "popularity": 37,
+      "normalized_popularity": 0.37,
+      "stream_count": 1000,
+      "log_stream_count": 6.90875477931522
+    }
+  },
+  {
+    "track_id": "TRK-C1EEDC9811A5",
+    "track_name": "Everyone time idea fast",
+    "artist_name": "Connor Salazar",
+    "genre": "R&B",
+    "country": "France",
+    "audio": {
+      "danceability": 0.12,
+      "energy": 0.74,
+      "loudness": -25.48,
+      "instrumentalness": 0.7,
+      "tempo": 145.3,
+      "duration_minutes": 5.772666666666667,
+      "key": 8,
+      "mode": 0
+    },
+    "context": {
+      "release_year": 2025,
+      "release_decade": 2020,
+      "explicit": 0,
+      "label": "Sony Music"
+    },
+    "popularity": {
+      "popularity": 25,
+      "normalized_popularity": 0.25,
+      "stream_count": 5000,
+      "log_stream_count": 8.517393171418904
+    }
+  },
+  {
+    "track_id": "TRK-2771CA3B385A",
+    "track_name": "Assume store",
+    "artist_name": "Michael Black",
+    "genre": "Hip-Hop",
+    "country": "France",
+    "audio": {
+      "danceability": 0.43,
+      "energy": 0.76,
+      "loudness": -50.94,
+      "instrumentalness": 0.436,
+      "tempo": 151.17,
+      "duration_minutes": 5.3699,
+      "key": 0,
+      "mode": 1
+    },
+    "context": {
+      "release_year": 2020,
+      "release_decade": 2020,
+      "explicit": 0,
+      "label": "Columbia"
+    },
+    "popularity": {
+      "popularity": 43,
+      "normalized_popularity": 0.43,
+      "stream_count": 1000,
+      "log_stream_count": 6.90875477931522
+    }
+  },
+  {
+    "track_id": "TRK-8695610364B1",
+    "track_name": "Paper",
+    "artist_name": "Curtis Olson",
+    "genre": "R&B",
+    "country": "Australia",
+    "audio": {
+      "danceability": 0.36,
+      "energy": 0.88,
+      "loudness": -2.07,
+      "instrumentalness": 0.615,
+      "tempo": 147.69,
+      "duration_minutes": 4.16385,
+      "key": 0,
+      "mode": 1
+    },
+    "context": {
+      "release_year": 2021,
+      "release_decade": 2020,
+      "explicit": 0,
+      "label": "Columbia"
+    },
+    "popularity": {
+      "popularity": 60,
+      "normalized_popularity": 0.6,
+      "stream_count": 67000,
+      "log_stream_count": 11.112462823634855
+    }
+  },
+  {
+    "track_id": "TRK-65035DFDF68D",
+    "track_name": "Price catch",
+    "artist_name": "Molly Schroeder",
+    "genre": "Folk",
+    "country": "India",
+    "audio": {
+      "danceability": 0.93,
+      "energy": 0.22,
+      "loudness": -26.48,
+      "instrumentalness": 0.086,
+      "tempo": 190.37,
+      "duration_minutes": 3.5267666666666666,
+      "key": 2,
+      "mode": 1
+    },
+    "context": {
+      "release_year": 2017,
+      "release_decade": 2010,
+      "explicit": 1,
+      "label": "Island Records"
+    },
+    "popularity": {
+      "popularity": 45,
+      "normalized_popularity": 0.45,
+      "stream_count": 1000,
+      "log_stream_count": 6.90875477931522
+    }
+  },
+  {
+    "track_id": "TRK-1481F7B66F45",
+    "track_name": "Capital through why",
+    "artist_name": "Deanna Hart",
+    "genre": "Pop",
+    "country": "United Kingdom",
+    "audio": {
+      "danceability": 0.27,
+      "energy": 0.57,
+      "loudness": -27.92,
+      "instrumentalness": 0.183,
+      "tempo": 167.64,
+      "duration_minutes": 4.86505,
+      "key": 8,
+      "mode": 0
+    },
+    "context": {
+      "release_year": 2015,
+      "release_decade": 2010,
+      "explicit": 0,
+      "label": "Island Records"
+    },
+    "popularity": {
+      "popularity": 48,
+      "normalized_popularity": 0.48,
+      "stream_count": 8000,
+      "log_stream_count": 8.987321812850125
+    }
+  },
+  {
+    "track_id": "TRK-D76DDB214383",
+    "track_name": "Great good despite top radio",
+    "artist_name": "Ashley Miller",
+    "genre": "Country",
+    "country": "United States",
+    "audio": {
+      "danceability": 0.09,
+      "energy": 0.57,
+      "loudness": -1.8,
+      "instrumentalness": 0.611,
+      "tempo": 96.4,
+      "duration_minutes": 4.192866666666666,
+      "key": 7,
+      "mode": 0
+    },
+    "context": {
+      "release_year": 2017,
+      "release_decade": 2010,
+      "explicit": 1,
+      "label": "Sony Music"
+    },
+    "popularity": {
+      "popularity": 61,
+      "normalized_popularity": 0.61,
+      "stream_count": 6000,
+      "log_stream_count": 8.699681400989514
+    }
+  },
+  {
+    "track_id": "TRK-F9BD70226360",
+    "track_name": "Activity send forget",
+    "artist_name": "Timothy Turner",
+    "genre": "Classical",
+    "country": "Australia",
+    "audio": {
+      "danceability": 0.06,
+      "energy": 0.25,
+      "loudness": -19.1,
+      "instrumentalness": 0.14,
+      "tempo": 98.31,
+      "duration_minutes": 6.965416666666667,
+      "key": 1,
+      "mode": 0
+    },
+    "context": {
+      "release_year": 2016,
+      "release_decade": 2010,
+      "explicit": 0,
+      "label": "Warner Music"
+    },
+    "popularity": {
+      "popularity": 53,
+      "normalized_popularity": 0.53,
+      "stream_count": 8000,
+      "log_stream_count": 8.987321812850125
+    }
+  },
+  {
+    "track_id": "TRK-357BC1FF47EE",
+    "track_name": "Heavy decision",
+    "artist_name": "Renee Roth",
+    "genre": "Folk",
+    "country": "Japan",
+    "audio": {
+      "danceability": 0.07,
+      "energy": 0.86,
+      "loudness": -53.08,
+      "instrumentalness": 0.605,
+      "tempo": 87.08,
+      "duration_minutes": 1.7957166666666666,
+      "key": 10,
+      "mode": 1
+    },
+    "context": {
+      "release_year": 2023,
+      "release_decade": 2020,
+      "explicit": 1,
+      "label": "XL Recordings"
+    },
+    "popularity": {
+      "popularity": 27,
+      "normalized_popularity": 0.27,
+      "stream_count": 1000,
+      "log_stream_count": 6.90875477931522
+    }
+  },
+  {
+    "track_id": "TRK-31DB1A39F087",
+    "track_name": "Step raise",
+    "artist_name": "Lindsey Oconnell",
+    "genre": "Folk",
+    "country": "Canada",
+    "audio": {
+      "danceability": 0.61,
+      "energy": 0.43,
+      "loudness": -24.29,
+      "instrumentalness": 0.376,
+      "tempo": 126.28,
+      "duration_minutes": 4.292633333333334,
+      "key": 6,
+      "mode": 1
+    },
+    "context": {
+      "release_year": 2022,
+      "release_decade": 2020,
+      "explicit": 0,
+      "label": "Warner Music"
+    },
+    "popularity": {
+      "popularity": 50,
+      "normalized_popularity": 0.5,
+      "stream_count": 1000,
+      "log_stream_count": 6.90875477931522
+    }
+  },
+  {
+    "track_id": "TRK-502B45C9CA96",
+    "track_name": "Thus group",
+    "artist_name": "Joseph Johnson",
+    "genre": "Reggaeton",
+    "country": "India",
+    "audio": {
+      "danceability": 0.13,
+      "energy": 0.22,
+      "loudness": -22.99,
+      "instrumentalness": 0.318,
+      "tempo": 72.33,
+      "duration_minutes": 2.3474166666666667,
+      "key": 5,
+      "mode": 0
+    },
+    "context": {
+      "release_year": 2024,
+      "release_decade": 2020,
+      "explicit": 0,
+      "label": "Columbia"
+    },
+    "popularity": {
+      "popularity": 58,
+      "normalized_popularity": 0.58,
+      "stream_count": 1000,
+      "log_stream_count": 6.90875477931522
+    }
+  },
+  {
+    "track_id": "TRK-D55142D5C8A3",
+    "track_name": "Radio program pay leg",
+    "artist_name": "Crystal Barnett",
+    "genre": "Metal",
+    "country": "Japan",
+    "audio": {
+      "danceability": 0.96,
+      "energy": 0.35,
+      "loudness": -35.7,
+      "instrumentalness": 0.238,
+      "tempo": 173.2,
+      "duration_minutes": 1.8302,
+      "key": 7,
+      "mode": 1
+    },
+    "context": {
+      "release_year": 2025,
+      "release_decade": 2020,
+      "explicit": 0,
+      "label": "XL Recordings"
+    },
+    "popularity": {
+      "popularity": 65,
+      "normalized_popularity": 0.65,
+      "stream_count": 60000,
+      "log_stream_count": 11.002116507732017
+    }
+  },
+  {
+    "track_id": "TRK-0BCB4BB0B74F",
+    "track_name": "Use hold",
+    "artist_name": "Maria Evans",
+    "genre": "Rock",
+    "country": "Germany",
+    "audio": {
+      "danceability": 0.54,
+      "energy": 0.83,
+      "loudness": -15.3,
+      "instrumentalness": 0.283,
+      "tempo": 173.18,
+      "duration_minutes": 1.5375833333333333,
+      "key": 3,
+      "mode": 1
+    },
+    "context": {
+      "release_year": 2025,
+      "release_decade": 2020,
+      "explicit": 0,
+      "label": "Universal Music"
+    },
+    "popularity": {
+      "popularity": 33,
+      "normalized_popularity": 0.33,
+      "stream_count": 2000,
+      "log_stream_count": 7.601402334583733
+    }
+  },
+  {
+    "track_id": "TRK-7E2CA8FCBB2B",
+    "track_name": "Hot type range camera",
+    "artist_name": "Alexandria Hill",
+    "genre": "Metal",
+    "country": "Germany",
+    "audio": {
+      "danceability": 0.14,
+      "energy": 0.65,
+      "loudness": -24.54,
+      "instrumentalness": 0.019,
+      "tempo": 130.09,
+      "duration_minutes": 6.566466666666667,
+      "key": 8,
+      "mode": 1
+    },
+    "context": {
+      "release_year": 2022,
+      "release_decade": 2020,
+      "explicit": 0,
+      "label": "Warner Music"
+    },
+    "popularity": {
+      "popularity": 80,
+      "normalized_popularity": 0.8,
+      "stream_count": 204000,
+      "log_stream_count": 12.225880174775122
+    }
+  },
+  {
+    "track_id": "TRK-DBA61A28B800",
+    "track_name": "Provide he above air",
+    "artist_name": "Kenneth Gay",
+    "genre": "Rock",
+    "country": "France",
+    "audio": {
+      "danceability": 0.14,
+      "energy": 0.3,
+      "loudness": -50.83,
+      "instrumentalness": 0.145,
+      "tempo": 96.76,
+      "duration_minutes": 6.32995,
+      "key": 6,
+      "mode": 0
+    },
+    "context": {
+      "release_year": 2020,
+      "release_decade": 2020,
+      "explicit": 0,
+      "label": "Independent"
+    },
+    "popularity": {
+      "popularity": 46,
+      "normalized_popularity": 0.46,
+      "stream_count": 2000,
+      "log_stream_count": 7.601402334583733
+    }
+  },
+  {
+    "track_id": "TRK-ADA805BE2619",
+    "track_name": "Officer level season",
+    "artist_name": "Terri Williamson",
+    "genre": "Reggaeton",
+    "country": "Brazil",
+    "audio": {
+      "danceability": 0.55,
+      "energy": 0.47,
+      "loudness": -41.82,
+      "instrumentalness": 0.051,
+      "tempo": 61.23,
+      "duration_minutes": 5.556266666666667,
+      "key": 5,
+      "mode": 0
+    },
+    "context": {
+      "release_year": 2020,
+      "release_decade": 2020,
+      "explicit": 0,
+      "label": "Sony Music"
+    },
+    "popularity": {
+      "popularity": 50,
+      "normalized_popularity": 0.5,
+      "stream_count": 4000,
+      "log_stream_count": 8.294299608857235
+    }
+  },
+  {
+    "track_id": "TRK-0D69EF12C70D",
+    "track_name": "Suggest",
+    "artist_name": "Lindsay Baird",
+    "genre": "Reggaeton",
+    "country": "United States",
+    "audio": {
+      "danceability": 0.14,
+      "energy": 0.27,
+      "loudness": -30.08,
+      "instrumentalness": 0.508,
+      "tempo": 97.12,
+      "duration_minutes": 4.80825,
+      "key": 0,
+      "mode": 1
+    },
+    "context": {
+      "release_year": 2019,
+      "release_decade": 2010,
+      "explicit": 0,
+      "label": "Island Records"
+    },
+    "popularity": {
+      "popularity": 50,
+      "normalized_popularity": 0.5,
+      "stream_count": 1000,
+      "log_stream_count": 6.90875477931522
+    }
+  },
+  {
+    "track_id": "TRK-3F29B6E6173E",
+    "track_name": "Plan result good ask",
+    "artist_name": "Jessica Douglas",
+    "genre": "Rock",
+    "country": "India",
+    "audio": {
+      "danceability": 0.75,
+      "energy": 0.33,
+      "loudness": -19.96,
+      "instrumentalness": 0.764,
+      "tempo": 166.49,
+      "duration_minutes": 3.43115,
+      "key": 8,
+      "mode": 1
+    },
+    "context": {
+      "release_year": 2021,
+      "release_decade": 2020,
+      "explicit": 1,
+      "label": "Independent"
+    },
+    "popularity": {
+      "popularity": 46,
+      "normalized_popularity": 0.46,
+      "stream_count": 16000,
+      "log_stream_count": 9.680406499268875
+    }
+  },
+  {
+    "track_id": "TRK-32FCD157ED35",
+    "track_name": "Practice can some",
+    "artist_name": "Donna Washington",
+    "genre": "Reggaeton",
+    "country": "United States",
+    "audio": {
+      "danceability": 0.81,
+      "energy": 0.7,
+      "loudness": -42.92,
+      "instrumentalness": 0.046,
+      "tempo": 148.96,
+      "duration_minutes": 5.000983333333333,
+      "key": 10,
+      "mode": 1
+    },
+    "context": {
+      "release_year": 2021,
+      "release_decade": 2020,
+      "explicit": 0,
+      "label": "Universal Music"
+    },
+    "popularity": {
+      "popularity": 47,
+      "normalized_popularity": 0.47,
+      "stream_count": 32000,
+      "log_stream_count": 10.373522431293592
+    }
+  },
+  {
+    "track_id": "TRK-C4603A6D3F7B",
+    "track_name": "Which similar",
+    "artist_name": "Eric Williamson",
+    "genre": "Classical",
+    "country": "France",
+    "audio": {
+      "danceability": 0.8,
+      "energy": 0.79,
+      "loudness": -22.14,
+      "instrumentalness": 0.092,
+      "tempo": 69.4,
+      "duration_minutes": 2.14925,
+      "key": 6,
+      "mode": 0
+    },
+    "context": {
+      "release_year": 2024,
+      "release_decade": 2020,
+      "explicit": 0,
+      "label": "Island Records"
+    },
+    "popularity": {
+      "popularity": 93,
+      "normalized_popularity": 0.93,
+      "stream_count": 85000,
+      "log_stream_count": 11.350418300109132
+    }
+  },
+  {
+    "track_id": "TRK-B0EE2950B307",
+    "track_name": "I",
+    "artist_name": "Pamela Mosley",
+    "genre": "Indie",
+    "country": "Canada",
+    "audio": {
+      "danceability": 0.17,
+      "energy": 0.66,
+      "loudness": -13.58,
+      "instrumentalness": 0.393,
+      "tempo": 199.72,
+      "duration_minutes": 3.22775,
+      "key": 8,
+      "mode": 0
+    },
+    "context": {
+      "release_year": 2020,
+      "release_decade": 2020,
+      "explicit": 1,
+      "label": "XL Recordings"
+    },
+    "popularity": {
+      "popularity": 45,
+      "normalized_popularity": 0.45,
+      "stream_count": 6000,
+      "log_stream_count": 8.699681400989514
+    }
+  }
+]
